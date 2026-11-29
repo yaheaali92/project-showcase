@@ -44,7 +44,7 @@ Generated conceptual illustration, not an actual interface or research result.
 
 ## Bounded public hardware source
 
-- [Baby-environment monitor candidate, host tests and diagrams](hardware/baby-monitor/README.md) — no cloud credentials or clinical claim.
+- [Baby Sensor Monitor — illustrated project documentation](case-studies/baby-monitor/en.md) — final source is private, with owner-approved access.
 
 The conceptual covers are distinct from historical circuit and interface evidence. The package carries no private repository history or general reuse licence.
 

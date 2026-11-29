@@ -1,67 +1,155 @@
-# Sensörlerle bebek ortamı izleme — bağlantılı akademik prototip
+# Sensörlerle Bebek İzleme
 
-[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Siteye dön](https://yahyaalali.com/tr/content-library/project/baby-monitor/)
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Sensörlerle Bebek İzleme](https://yahyaalali.com/tr/works/baby-monitor/)
 
-![Üretilmiş kavramsal bebek ortamı izleme kapağı; cihaz veya çocuk deneyi değildir](../../hardware/baby-monitor/assets/baby-monitor-concept-r5.webp)
+## Nabız, oksijen doygunluğu ve bebeğin çevresi bir arada
 
-Gözlem ve veri kalitesi için kavramsal kapak; çalışan ürün değildir.
+Sensörlerle Bebek İzleme, nabız ve kandaki oksijen doygunluğu tahminlerini hareket, ses, ortam sıcaklığı ve nemle bir araya getirir. Proje, her sensörü ayrı ayrı takip etmek yerine değerleri, güncelliği ve kanal durumunu aynı akışta düzenleyerek değişimleri izlemeyi kolaylaştırır.
 
-## Fikir ve bağlam
+![Projenin sensörlerini gösteren üretilmiş çizim.](assets/cover.webp)
 
-Çalışma 2024 ders projesi olarak sensör girdilerini tek kartta topluyor, Serial ve Arduino IoT Cloud üzerinden gösteriyordu. Güncel incelemesi güncel ölçümün, sensör hatasından doğan sıfırdan veya bağlantı kesildikten sonra bellekte kalan eski değerden nasıl ayrılacağını ele alır.
+Projenin sensörlerini gösteren üretilmiş çizim.
 
-## Bileşenler ve yorum sınırları
+**Denetleyici:** ESP8266 · NodeMCU
 
-| Bileşen  | Gerçek girdi                                             | Yorum sınırı                                      |
-| -------- | -------------------------------------------------------- | ------------------------------------------------- |
-| DHT11    | Ortam sıcaklığı ve nemi                                  | Vücut sıcaklığı değildir                          |
-| MAX30102 | Nabız/doygunluk tahmini için kırmızı ve kızılötesi girdi | Algoritma geçerliliği klinik doğruluğu kanıtlamaz |
-| HC-SR501 | PIR hareket sinyali                                      | Düşmeyi veya belirli davranışı kanıtlamaz         |
-| MAX9814  | Mikrofon yükseltecinden analog örnek                     | Kalibre desibel veya ağlama teşhisi değildir      |
+**Diller:** Arapça · İngilizce · Türkçe
 
-## Güncel katkım
+**Aşama:** Geliştirme ve doğrulama
 
-Ekim 2026'da örnek kabulünü, gösterimden ve durum-değişikliği bildiriminden ayıran bağımsız sürümü geliştirdim. Özgün ders dosyaları korundu. Bu değişiklikler eski teslim tarihine mal edilmez; kitaplıklar ve sinyal işleme algoritması yazarlarına aittir. İncelenen sınırlı kaynak ve raporlar Arduino IoT Cloud yolundadır; Blynk varsayımsal olarak birleştirilmedi.
+## 01 · Fikir ve görsel kimlik
 
-## Örnekten duruma
+Fikir, bebeğe ilişkin göstergelerle çevresini aynı bağlamda görme ihtiyacından doğar. Sensörler sinyalleri toplar; denetleyici bunları düzenleyip izlenebilir hâle getirir. Görsel kimlik, bebeği temsil eden merkezî bir nokta çevresinde birleşen iki şerit ve ortalarındaki nabız dalgasıyla bu bağı anlatır.
 
-Okumalarda eksik, güncel, geçersiz veya eski durumu açıkça belirtilir. Sensör hatası normal durum olmaz; son geçerli değer yeni ölçüm diye gönderilmez. Döngü sayısı yerine süreyle zamanlama yapılır; optik sensör başlamadığında diğer kanallar sürer. FIFO okuma sınırlıdır, örnek için sonsuz bekleme yoktur.
+### Bebeğin çevresinde buluşan sinyaller
 
-Durum geçişinde sınırlı bekleme ve kaybolmayan bekleyen geçiş kullanılır. Bağlantı gecikmesi ve eski veriyi gizleme yapay girdilerle test edildi; aday gerçek bulut gönderimi yapmaz, eski kimlik bilgilerini kullanmaz. Kalibre edilmemiş tarihsel sağlık eşikleri onaylı tıbbi ayar değildir.
+![Bebeğin çevresinde buluşan sinyaller](assets/identity-tr.svg)
 
-## Doğrulama ve sınırlar
+İç içe geçen iki yol, bebeğin göstergeleriyle çevresindeki okumaları bağlar. Ortadaki nokta bebeği, dalga ise nabzı çağrıştırır. Lacivert zemindeki altın ve turkuaz, küçük boyutta ve büyütmede sakin ve anlaşılır bir kimlik oluşturur.
 
-34 yerel C++ mantık senaryosu ve sahte sensör, Serial ve algoritma çıktısıyla üç dilde tekrarlanan 8 bağdaştırıcı etkileşim senaryosu başarılı oldu. Hata, sonlu olmayan/eski veri, örnek sırası, sayaç taşması, zamanlama, bildirim ve benzetilen bağlantı incelendi. Bunlar çocuk/cihaz ölçümü veya nabız algoritmasının doğrulaması değildir.
+**01 · İç içe geçen yollar** — Optik tahminlerle ortam okumalarının tek sistemde birleşmesini simgeler.
 
-NodeMCU/ESP8266 adayı Arduino CLI 1.5.1, çekirdek 3.1.2 ve [derleme sözleşmesindeki](../../hardware/baby-monitor/build-target.json) sabit sürümlü kitaplıklarla derlendi; dış MAX3010x kitaplığından makro yeniden tanımlama uyarısı geldi. Bağlantı, kalibrasyon, sürücü süresi ve güç gerçek donanımda test edilmedi. Doğruluk/klinik onay iddiası yoktur. Üretilmiş kapak kavramsaldır. Temizlenmiş aday kaynak ve bilgisayar testleri şimdi açıktır; özgün rapor, kimlik bilgileri ve özel geliştirme geçmişi saklıdır.
+**02 · Merkezdeki nokta** — Tıbbi görüntü veya koruma iddiası olmadan bebeği fikrin merkezine yerleştirir.
+
+**03 · Nabız dalgası** — Sinyaldeki değişimleri izlemeyi anlatır; uygulanmış EKG işlevi iddiası değildir.
+
+## 02 · Sensörler neleri izler?
+
+### Nabız ve oksijen doygunluğu · MAX30102
+
+Optik sensör temas noktasından yansıyan ışıktaki değişimi toplar. İşlenen sinyal, nabız ve oksijen doygunluğu tahminleri sağlayarak projeyi bebeğe ilişkin göstergelerin takibine bağlar.
+
+### Ortam sıcaklığı ve nem · DHT11
+
+Sensör bebeğin çevresindeki hava sıcaklığını ve nemi okuyarak ortam koşullarını takibin açık bir parçası hâline getirir.
+
+### Bebeğin çevresindeki hareket · HC-SR501
+
+Kapsama alanındaki hareket değişimlerini algılar ve diğer okumaların yanına etkinlik sinyali ekler.
+
+### Çevredeki ses · MAX9814
+
+Mikrofon çevredeki ses sinyalinin değişimini toplar; hareket ve ortam okumalarının yanına akustik bir görünüm ekler.
+
+## 03 · Okumalardan anlaşılır takibe
+
+Her okuma bağlantılı üç aşamadan geçer: sensör veriyi toplar, denetleyici düzenler, yerel kayıt ise değeri ve güncelliğini sunar. Böylece birden fazla kanal birlikte izlenebilir ve incelenmesi gereken kanal anlaşılır.
+
+**01 · Sensörler toplar** — Optik, ortam, hareket ve ses sensörleri farklı girdiler sağlar.
+
+**02 · Denetleyici düzenler** — Denetleyici örnekleri sıralar, kabul edilemeyen veya güncelliğini yitiren veriyi reddeder.
+
+**03 · Takip anlaşılır hâle gelir** — Yerel kayıt; değeri, kanal durumunu ve okuma zamanını bir araya getirir.
+
+### Proje nasıl kullanılır?
+
+1. Sensörler yapılandırılır ve yazılımı çalıştırıp çıktıyı izlemek için denetleyici bilgisayara bağlanır.
+
+2. Ortam okumaları toplanır; sistem kurulumuna uygun temaslı sensör üzerinden optik sinyal alınır.
+
+3. Değerler, kanal durumu ve verilerin güncelliği incelenir; saha kullanımından önce kalibrasyon ve doğrulama tamamlanır.
+
+### İzleme panelini keşfedin
+
+Örnek verilerle etkileşimli panel: okuma durumunu değiştirin; hareket ve ses göstergelerini ayarlayarak sinyallerin nasıl değiştiğini görün.
+
+Fikri açıklayan bir simülasyondur; cihaz bağlantısı veya bir bebeğe ait ölçüm değildir.
+
+[↗ İzleme panelini keşfedin](https://yahyaalali.com/tr/works/baby-monitor/#baby-monitor-section-3)
+
+## 04 · Sensörler ve cihaz mimarisi
+
+Sensörlerin yapısını ve çalışma ilkesini açıklayan üretilmiş çizimler.
+
+### Optik okuma nerede başlar?
+
+![Bir kişiyi veya klinik okumaları göstermeyen, optik sensör ve iki ışık yolunun üretilmiş açıklayıcı görseli](assets/optical.webp)
+
+Sensör kırmızı ve kızılötesi ışık yayar, geri dönen sinyali alır. Algoritma sinyaldeki değişimleri nabız ve oksijen doygunluğu tahminlerine dönüştürür; temas konumu, hareket ve sinyal kalitesi ölçümü etkiler.
+
+### Çevreye açılan üç pencere
+
+![Mavi sıcaklık ve nem sensörü, hareket sensörü kubbesi ve mikrofonun üretilmiş görseli](assets/environment.webp)
+
+Hava sıcaklığı, nem, hareket ve ses, optik okumalara bağlam katar. Her sensör farklı bir pencere açar; birlikte bebeğin çevresindeki değişimleri takip etmeyi kolaylaştırırlar.
+
+### Denetleyicideki sinyal bağlantıları
+
+Harita, mevcut kaynaktaki sinyal atamalarını izler. Bağlantı adları mantıksaldır; belirli bir karttaki fiziksel bacak konumlarını göstermez.
+
+![Denetleyicideki sinyal bağlantıları](assets/signals-tr.svg)
+
+- **DHT11 · D3** — Ortam sıcaklığı ve nem girdisi.
+
+- **MAX30102 · D2 · SDA / D1 · SCL** — Optik sensörün ortak veri yolu bağlantıları.
+
+- **HC-SR501 · D4** — Dijital hareket girdisi.
+
+- **MAX9814 · A0** — Analog mikrofon örneği girdisi.
+
+Bu bir sinyal haritasıdır, elektriksel onay değildir. Besleme, gerilim düzeyleri, A0 ve açılış bacakları fiziksel bağlantıdan önce incelenmelidir.
+
+## 05 · Teknoloji ve geliştirme
+
+Üç açık sorumluluk: cihaz yazılımı, sensörlerin bağlanması, davranış testleri ve dokümantasyon. Bu ayrım her parçanın geliştirilmesini ve incelenmesini kolaylaştırır.
+
+### Cihaz yazılımı
+
+**C++ · Arduino · ESP8266**
+Bağımsız okuma ve zamanlama mantığı, sınırları belirli ayarlar ve üç dil için derleme.
+
+### Sensör entegrasyonu
+
+**I²C · DHT · SparkFun MAX3010x**
+Sensör okuma, optik örnek taşıma ve nabız ile doygunluğu tahmin eden algoritma.
+
+### Doğrulama ve belgeler
+
+**Mantık ve entegrasyon testleri · Üç dilde belgeler**
+Kesinti, örnek kaybı, eski veri ve iyileşme senaryoları; test başarısı donanım doğruluğundan ayrılır.
+
+### Tamamlanmış bir cihaza doğru
+
+Geliştirme vizyonu; ortam ünitesini temaslı optik başlıktan ayırır, uygun bir cilt sıcaklığı kanalı ve planlanmış ısı yalıtımı öngörür. Her yol ayrı geliştirilip yapılandırılarak doğrulama ve kalibrasyondan sonra daha bütünleşik bir takip deneyimine ilerlenebilir.
+
+Özgün dokümantasyon Arduino IoT Cloud üzerinden bir sunum içerir. Geliştirme vizyonu, okumaları takibi kolaylaştıran iletişim ve uygulama deneyimiyle birleştirmeyi ele alır.
+
+### Yazılım doğrulaması ve sınırları
+
+- Korunan yazılım incelemesinde 99 farklı senaryo ve dil tekrarlarıyla 197 yürütme başarılı oldu.
+
+- ESP8266 hedefi için üç gerçek firmware derlemesi başarılı oldu; bu, kayıtlı ayarlarda derlenebilirliği gösterir.
+
+- Bağlantı, kalibrasyon, zamanlama, güç, sensör doğruluğu ve gerçek ölçüm denemeleri ayrı aşamalardır. Sonuçlar bebek deneyi veya tıbbi onay oluşturmaz.
+
+Mevcut yazılım okumaları bir bilgisayar üzerinden yerel olarak sunar. Donanım doğrulaması, kalibrasyon ve ölçüm doğruluğu henüz doğrulanmalıdır; proje onaylı bir tıbbi izleme cihazı değildir. DHT11 çevredeki havayı ölçer; vücut sıcaklığı ayrı bir algılama kanalı gerektirir.
+
+Son kaynak özel depoda tutulur. Sahibi onaylı kişilere erişim verir; bu genel belgeyi okumak için hesap gerekmez.
+
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Sensörlerle Bebek İzleme](https://yahyaalali.com/tr/works/baby-monitor/)
 
 ## Teknik kaynaklar
 
-- [Adafruit DHT](https://github.com/adafruit/DHT-sensor-library/blob/master/DHT.cpp)
-- [SparkFun MAX3010x](https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library/blob/master/src/MAX30105.cpp)
-- [MAX30102](https://www.analog.com/en/products/max30102.html)
-- [MAX9814](https://www.analog.com/en/products/max9814.html)
-- [ESP8266](https://arduino-esp8266.readthedocs.io/en/latest/reference.html)
-
-## Açıklayıcı veri akışı
-
-```mermaid
-flowchart TD
-  DHT["DHT11"] --> MCU["ESP8266: Sınırlı toplama"]
-  OPT["MAX30102"] --> MCU
-  PIR["HC-SR501"] --> MCU
-  MIC["MAX9814"] --> MCU
-  MCU --> VALID["Geçerlilik ve ölçüm zamanı"]
-  VALID --> STATE["Güncel, eksik, geçersiz veya eski"]
-  STATE --> OUT["Durum gösterimi; canlı bulut gönderimi kapalı"]
-```
-
-## Tarihsel kanıt ve koşullu bağlantı
-
-![Ders kaynağından tarihsel sinyal dağılımı](../../hardware/baby-monitor/assets/baby-monitor-signal-map.svg)
-
-D3/D4/D2/D1/A0 haritası kod ve rapordaki tarihsel atamayı gösterir; güvenli beslemeyi kanıtlamaz. [Fritzing çizimi](../../hardware/baby-monitor/assets/baby-monitor-historical-fritzing.webp) ve [Arduino IoT Cloud panosu](../../hardware/baby-monitor/assets/baby-monitor-historical-cloud.webp) rapordan kesitlerdir. Pano sayıları ham kayıt, zaman bilgisi ve kalibrasyon olmadan doğrulanmış çocuk ölçümü sayılmaz.
-
-![Koşullu bebek izleme yeniden kurulum devresi](../../hardware/baby-monitor/assets/baby-monitor-reference-wiring.svg)
-
-Aday DHT11'i D6'ya ve PIR'ı D7'ye taşıyarak açılış uçlarından uzaklaştırır. MAX30102 modülünün regülatör ve I²C düzeyleri ile kesin NodeMCU kartının A0 aralığı hâlâ doğrulanmalıdır. [Temizlenmiş genel paket](../../hardware/baby-monitor/README.tr.md) kod, yapay testler ve [üç dilli bağlantı kılavuzu](../../hardware/baby-monitor/WIRING.md) içerir; fiziksel veya klinik sonuç değildir.
+- [MAX30102 · Analog Devices](https://www.analog.com/en/products/MAX30102.html)
+- [DHT11 · Aosong](https://cdn-shop.adafruit.com/datasheets/DHT11-chinese.pdf)
+- [ESP8266 Arduino Core](https://arduino-esp8266.readthedocs.io/en/latest/)
+- [SparkFun MAX3010x](https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library)

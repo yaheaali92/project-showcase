@@ -1,67 +1,155 @@
-# Sensor-based baby environment monitor — connected academic prototype
+# Baby Sensor Monitor
 
-[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Return to the site](https://yahyaalali.com/en/content-library/project/baby-monitor/)
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Baby Sensor Monitor](https://yahyaalali.com/en/works/baby-monitor/)
 
-![Generated conceptual baby-environment monitor cover, not a device or child trial](../../hardware/baby-monitor/assets/baby-monitor-concept-r5.webp)
+## Pulse, oxygen saturation and the child’s surroundings, brought together
 
-Conceptual cover for observation and data quality; not a running product.
+Baby Sensor Monitor brings pulse-rate and blood-oxygen estimates together with movement, sound, ambient temperature and humidity. Instead of treating every sensor in isolation, the project organizes their readings into one clear path, keeping values, freshness and channel status together.
 
-## Idea and context
+![Generated illustration of the project’s sensors.](assets/cover.webp)
 
-This work began as a 2024 course project gathering sensor inputs on one board and displaying them through Serial and Arduino IoT Cloud. Its review asks an engineering question: how can a reader distinguish a fresh measurement from a failure-generated zero or an old value left after a disconnect?
+Generated illustration of the project’s sensors.
 
-## Components and interpretation
+**Controller:** ESP8266 · NodeMCU
 
-| Component | Actual input                                                  | Interpretation limit                                          |
-| --------- | ------------------------------------------------------------- | ------------------------------------------------------------- |
-| DHT11     | Ambient temperature and humidity                              | Not body temperature                                          |
-| MAX30102  | Red/infrared optical input for pulse and saturation estimates | Algorithm validity alone does not establish clinical accuracy |
-| HC-SR501  | PIR motion signal                                             | Does not establish a fall or specific behaviour               |
-| MAX9814   | Analogue microphone-amplifier sample                          | Not calibrated decibels or a crying diagnosis                 |
+**Languages:** Arabic · English · Turkish
 
-## My modern contribution
+**Stage:** Development and verification
 
-In October 2026 I developed an independent revision separating sample acceptance from presentation and state-change notification, preserving original course files. These are later changes, not part of the old submission; libraries and the signal-processing algorithm belong to their authors. The bounded source and reports follow Arduino IoT Cloud; Blynk was not merged by assumption.
+## 01 · Idea and visual identity
 
-## From sample to state
+The idea starts with a simple need: understand the child’s indicators and surroundings in one context. Sensors collect the signals; the controller organizes and presents them for observation. The identity expresses this connection through two interlaced paths around a central point representing the child, with a pulse wave at their centre.
 
-Readings have explicit missing, fresh, invalid or stale states. Failure cannot become a normal indication, and the last good value cannot travel as a new measurement. Time-based schedules replace loop counts; other channels remain usable when the optical sensor fails to start. FIFO draining is bounded and never waits indefinitely for samples.
+### Signals meeting around the child
 
-State transitions use a bounded cooldown and a pending transition instead of silently losing it. Reconnect delays and stale-value masking were tested synthetically; the candidate makes no live cloud transmission and reuses no old credentials. Historical, uncalibrated health thresholds are not approved medical settings.
+![Signals meeting around the child](assets/identity-en.svg)
 
-## Verification and limits
+Two interlaced paths connect the child’s indicators with the surrounding environment. A central point evokes the child, while a wave refers to pulse. Gold and teal meet on a navy ground, keeping the identity calm and clear both small and enlarged.
 
-34 local C++ logic cases passed, plus 8 adapter-interaction scenarios repeated in Arabic, English and Turkish with fake sensors, Serial and algorithm output. They cover faults, non-finite/stale data, sample order, clock rollover, scheduling, notifications and simulated connection state. These are not child/device measurements or validation of the pulse algorithm itself.
+**01 · Interlaced paths** — They connect optical estimates and environmental readings within one system.
 
-The candidate compiled for NodeMCU/ESP8266 with Arduino CLI 1.5.1, core 3.1.2 and the pinned libraries in the [build contract](../../hardware/baby-monitor/build-target.json); the external MAX3010x library emitted a macro-redefinition warning. Wiring, calibration, driver timing and power were not tested on hardware. No accuracy or clinical approval is claimed. The generated cover is conceptual. A sanitized source candidate and host tests are now public; the original report, credentials and development history remain private.
+**02 · Central point** — It places the child at the centre of the idea, without a medical image or a protection claim.
+
+**03 · Pulse wave** — It represents following changes in a signal; it does not claim an implemented ECG function.
+
+## 02 · What do the sensors observe?
+
+### Pulse and oxygen saturation · MAX30102
+
+The optical sensor captures changes in reflected light at the contact point. Processing the signal produces pulse-rate and oxygen-saturation estimates, connecting the project to observation of the child’s indicators.
+
+### Ambient temperature and humidity · DHT11
+
+The sensor reads air temperature and humidity around the child, making the surrounding conditions a clear part of observation.
+
+### Movement around the child · HC-SR501
+
+The sensor detects changes in movement within its coverage area, adding an activity signal alongside the other readings.
+
+### Surrounding sound · MAX9814
+
+The microphone captures changes in the surrounding sound signal, adding an acoustic view alongside movement and environmental readings.
+
+## 03 · From readings to a clearer view
+
+Each reading passes through three connected stages: the sensor captures it, the controller organizes it, and a local record presents its value and freshness. This structure makes several channels easier to follow and identifies the channel that needs attention.
+
+**01 · Sensors capture** — Optical, environmental, movement and sound sensors provide different inputs.
+
+**02 · Controller coordinates** — The controller orders samples and rejects unacceptable or outdated data.
+
+**03 · Readings become clearer** — A local record brings together the value, channel status and reading time.
+
+### How is the project used?
+
+1. Configure the sensors and connect the controller to a computer to run the firmware and follow its output.
+
+2. Collect environmental readings and receive the optical signal through the contact sensor according to the system setup.
+
+3. Review values, channel status and data freshness, then complete calibration and validation before field use.
+
+### Explore the monitoring dashboard
+
+An interactive dashboard with illustrative data: change the reading state and adjust movement and sound to see the displayed signals respond.
+
+A simulation explaining the idea, not a device connection or readings from a child.
+
+[↗ Explore the monitoring dashboard](https://yahyaalali.com/en/works/baby-monitor/#baby-monitor-section-3)
+
+## 04 · Sensors and device architecture
+
+Generated illustrations explaining the sensors and how they work.
+
+### Where does an optical reading begin?
+
+![Generated illustration of an optical sensor and two explanatory light paths, without a person or clinical readings](assets/optical.webp)
+
+The sensor emits red and infrared light and receives the returning signal. The algorithm processes its changes into pulse and oxygen-saturation estimates; contact position, movement and signal quality affect the measurement.
+
+### Three views of the surroundings
+
+![Generated illustration of a blue temperature and humidity sensor, a movement-sensor dome and a microphone](assets/environment.webp)
+
+Air temperature, humidity, movement and sound add context to the optical readings. Each sensor offers a different view; together they make changes around the child easier to follow.
+
+### Signal assignments at the controller
+
+This map follows the assignments in the current source. Port names are logical connections, not physical pin positions on a particular board.
+
+![Signal assignments at the controller](assets/signals-en.svg)
+
+- **DHT11 · D3** — Ambient temperature and humidity input.
+
+- **MAX30102 · D2 · SDA / D1 · SCL** — Shared-bus connections to the optical sensor.
+
+- **HC-SR501 · D4** — Digital movement input.
+
+- **MAX9814 · A0** — Analogue microphone sample input.
+
+A signal map, not electrical approval. Supply, voltage levels, A0 and boot pins require review before physical wiring.
+
+## 05 · Technology and development
+
+Three clear responsibilities: device programming, sensor integration, and behavioral testing and documentation. Separating them makes each part easier to develop and review.
+
+### Firmware
+
+**C++ · Arduino · ESP8266**
+Independent reading and scheduling logic, bounded configuration and builds for three languages.
+
+### Sensor integration
+
+**I²C · DHT · SparkFun MAX3010x**
+Sensor reading, optical sample transport and an algorithm estimating pulse and saturation.
+
+### Verification and documentation
+
+**Logic and integration tests · Trilingual documentation**
+Fault, sample-loss, stale-data and recovery coverage, separating test success from hardware accuracy.
+
+### Towards a complete device
+
+The development vision separates an environmental unit from a skin-contact optical head, with an appropriate skin-temperature channel and considered thermal isolation. Each path can then be developed and configured separately, towards a more integrated experience after validation and calibration.
+
+The original documentation includes an Arduino IoT Cloud presentation. The development vision explores connecting the readings to a communication and application experience that makes observation easier.
+
+### Software verification and what it establishes
+
+- The preserved software review passed 99 distinct scenarios and 197 executions including language repetition.
+
+- Three real firmware builds passed for the ESP8266 target, establishing buildability under the recorded configuration.
+
+- Wiring, calibration, timing, power, sensor accuracy and real measurement trials remain separate stages. These results establish neither a child trial nor medical approval.
+
+The current firmware presents readings locally through a computer. Hardware verification, calibration and measurement accuracy remain to be established; this is not an authorized medical monitor. DHT11 measures surrounding air; body temperature requires a separate sensing channel.
+
+The final source is held in a private repository. The owner grants access to approved collaborators; this public documentation requires no account.
+
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Baby Sensor Monitor](https://yahyaalali.com/en/works/baby-monitor/)
 
 ## Technical references
 
-- [Adafruit DHT](https://github.com/adafruit/DHT-sensor-library/blob/master/DHT.cpp)
-- [SparkFun MAX3010x](https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library/blob/master/src/MAX30105.cpp)
-- [MAX30102](https://www.analog.com/en/products/max30102.html)
-- [MAX9814](https://www.analog.com/en/products/max9814.html)
-- [ESP8266](https://arduino-esp8266.readthedocs.io/en/latest/reference.html)
-
-## Illustrative data flow
-
-```mermaid
-flowchart TD
-  DHT["DHT11"] --> MCU["ESP8266: Bounded collection"]
-  OPT["MAX30102"] --> MCU
-  PIR["HC-SR501"] --> MCU
-  MIC["MAX9814"] --> MCU
-  MCU --> VALID["Validity and measurement time"]
-  VALID --> STATE["Fresh, missing, invalid or stale"]
-  STATE --> OUT["State display; live cloud transmission disabled"]
-```
-
-## Historical evidence versus conditional reference
-
-![Historical signal assignment from the course source](../../hardware/baby-monitor/assets/baby-monitor-signal-map.svg)
-
-The historical D3/D4/D2/D1/A0 map reflects the sketch and report, not safe power wiring. The cropped [Fritzing figure](../../hardware/baby-monitor/assets/baby-monitor-historical-fritzing.webp) and [Arduino IoT Cloud dashboard](../../hardware/baby-monitor/assets/baby-monitor-historical-cloud.webp) are course-report illustrations. Dashboard values are not reproducible child measurements without raw logs, timing and calibration.
-
-![Conditional baby-monitor rebuild circuit](../../hardware/baby-monitor/assets/baby-monitor-reference-wiring.svg)
-
-The proposed candidate moves DHT11 to D6 and PIR to D7 to avoid boot-strapping pins. Its MAX30102 breakout power/level shifting and NodeMCU A0 input range remain conditional. The [sanitized public package](../../hardware/baby-monitor/README.md) contains code, synthetic tests and the [trilingual wiring guide](../../hardware/baby-monitor/WIRING.md); it does not establish a physical or clinical result.
+- [MAX30102 · Analog Devices](https://www.analog.com/en/products/MAX30102.html)
+- [DHT11 · Aosong](https://cdn-shop.adafruit.com/datasheets/DHT11-chinese.pdf)
+- [ESP8266 Arduino Core](https://arduino-esp8266.readthedocs.io/en/latest/)
+- [SparkFun MAX3010x](https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library)

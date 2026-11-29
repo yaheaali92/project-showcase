@@ -1,0 +1,37 @@
+{
+  "portfolioCommit": "8d3e63680d8c1818718bb2e0c413de298da46ea0",
+  "sourceFirmwareCommit": "f8ae1293b9b489c7bab6ebf165236fd7b60f565d",
+  "copySha256": "26e5acb7088ec06a3e773ffef6c1b543c25b010dd1fc031a50d8e50fc9d24933",
+  "assets": [
+    {
+      "path": "assets/cover.webp",
+      "source": "images/work/child-environment-card-v3/cover-1200.webp",
+      "sha256": "de80ac89e797256cb3efff29396ecf878e658b1691dac2a5bb09302476effbf2",
+      "bytes": 130304,
+      "origin": "Approved portfolio illustration/identity; not a device photograph or clinical evidence"
+    },
+    {
+      "path": "assets/mark.svg",
+      "source": "images/work/child-environment-card-v3/mark.svg",
+      "sha256": "3e59895b36a4a0393559d6913567697341b7dbe0344fe9195dbaf6f388465d37",
+      "bytes": 1354,
+      "origin": "Approved portfolio illustration/identity; not a device photograph or clinical evidence"
+    },
+    {
+      "path": "assets/optical.webp",
+      "source": "images/work/child-sensor-detail-v1/optical-1200.webp",
+      "sha256": "8f4441cf02787c53b52d15ec4453997c9f17ca0210091061db68e23853aac876",
+      "bytes": 107914,
+      "origin": "Approved portfolio illustration/identity; not a device photograph or clinical evidence"
+    },
+    {
+      "path": "assets/environment.webp",
+      "source": "images/work/child-sensor-detail-v1/environment-1200.webp",
+      "sha256": "d616955e5f973a44190a20e29339648f122bfdb1f5b999060bf568ca45aa6402",
+      "bytes": 100994,
+      "origin": "Approved portfolio illustration/identity; not a device photograph or clinical evidence"
+    }
+  ],
+  "derivedVectors": "Signal labels and numbered identity callouts reproduce accepted portfolio data; static documentation equivalents, not photographs, wiring approval or new product features.",
+  "rights": "Owner-directed project display only; no general reuse license."
+}

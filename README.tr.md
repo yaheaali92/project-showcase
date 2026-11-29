@@ -44,7 +44,7 @@ Yazımı süren Arapça öğretim kitabı: ilk iki ünite okunabilir, üçüncü
 
 ## Sınırlı genel donanım kaynak paketleri
 
-- [Bebek ortamı izleme adayı, testleri ve şemaları](hardware/baby-monitor/README.tr.md) — bulut kimlik bilgisi veya klinik iddia yoktur.
+- [Sensörlerle Bebek İzleme — görselli proje belgesi](case-studies/baby-monitor/tr.md) — son kaynak özeldir, erişimi sahibi onaylar.
 
 Kavramsal kapaklar tarihsel devre ve arayüz kanıtlarından ayrılır. Paketler özel depo geçmişi veya genel yeniden kullanım lisansı içermez.
 

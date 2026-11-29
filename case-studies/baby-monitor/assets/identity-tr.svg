@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="680" viewBox="0 0 400 340"><title>Bebeğin çevresinde buluşan sinyaller</title><rect width="400" height="340" rx="20" fill="#f4f5f1"/><svg x="72" y="42" xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="base" x1="20" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#263f4b"/><stop offset="1" stop-color="#101e2c"/></linearGradient>
+    <linearGradient id="gold" x1="36" y1="24" x2="103" y2="99" gradientUnits="userSpaceOnUse"><stop stop-color="#f7e6bd"/><stop offset=".46" stop-color="#d3af72"/><stop offset="1" stop-color="#b8884d"/></linearGradient>
+    <linearGradient id="teal" x1="25" y1="43" x2="88" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#b4e2d5"/><stop offset=".55" stop-color="#70c0bd"/><stop offset="1" stop-color="#45939d"/></linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#base)"/>
+  <rect x="5.5" y="5.5" width="117" height="117" rx="23" stroke="#d6bc86" stroke-opacity=".3"/>
+  <path d="M68 24C84 36 104 48 104 68C104 89 86 103 67 99C48 95 43 76 56 62L65 70C59 78 62 86 71 88C82 90 92 82 91 71C90 59 77 49 62 38Z" fill="url(#gold)"/>
+  <path d="M60 24C44 36 24 48 24 68C24 89 42 103 61 99L70 89C50 95 37 84 37 71C37 59 50 49 66 38Z" fill="url(#teal)"/>
+  <path d="M43 68H52L58 57L65 79L72 64H84" stroke="#f1e4c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="65" cy="49" r="5" fill="#f1e4c8"/>
+</svg>
+<path d="M334 112H309L268 150M68 88H128L202 138M68 270H125L202 198" fill="none" stroke="#286c70" stroke-width="2"/><circle cx="354" cy="112" r="18" fill="#173039"/><text x="354" y="117" text-anchor="middle" font-family="Times New Roman,serif" font-size="15" fill="white">01</text><circle cx="48" cy="88" r="18" fill="#173039"/><text x="48" y="93" text-anchor="middle" font-family="Times New Roman,serif" font-size="15" fill="white">02</text><circle cx="48" cy="270" r="18" fill="#173039"/><text x="48" y="275" text-anchor="middle" font-family="Times New Roman,serif" font-size="15" fill="white">03</text></svg>
