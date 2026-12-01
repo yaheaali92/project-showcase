@@ -26,7 +26,7 @@ Case studies for the projects presented on my portfolio: their problem, my role,
 
 | Work | Status |
 | --- | --- |
-| [Visual Interaction Lab](case-studies/visual-interaction-lab/en.md) | Local verification; private release candidate |
+| [Visual Interaction Lab](case-studies/visual-interaction-lab/en.md) | [العربية](case-studies/visual-interaction-lab/ar.md) · [English](case-studies/visual-interaction-lab/en.md) · [Türkçe](case-studies/visual-interaction-lab/tr.md) |
 | [Residue Number System and CRT](case-studies/residue-number-system-crt/en.md) | Locally tested educational implementation |
 | [Concurrent Samurai Sudoku](case-studies/samurai-sudoku/en.md) | Locally tested educational implementation |
 
