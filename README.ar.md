@@ -28,7 +28,7 @@
 | --- | --- |
 | [مختبر التفاعل البصري](case-studies/visual-interaction-lab/ar.md) | مرشح إصدار خاص متحقق محليًا |
 | [نظام الأعداد بالبواقي ومبرهنة الباقي الصينية](case-studies/residue-number-system-crt/ar.md) | تنفيذ تعليمي مختبر محليًا |
-| [حل Samurai Sudoku بالتزامن](case-studies/samurai-sudoku/ar.md) | تنفيذ تعليمي مختبر محليًا |
+| [استوديو ساموراي سودوكو](https://github.com/yaheaali92/samurai-sudoku-studio-docs/blob/main/docs/ar/public-1.0.0.md) | التوثيق الحالي للإصدار 1.0.0 |
 
 [أساسيات الشبكات — فهرس القراءة المنشور](https://yahyaalali.com/books/network-foundations/)
 
