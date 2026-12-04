@@ -28,7 +28,7 @@ Case studies for the projects presented on my portfolio: their problem, my role,
 | --- | --- |
 | [Visual Interaction Lab](case-studies/visual-interaction-lab/en.md) | [العربية](case-studies/visual-interaction-lab/ar.md) · [English](case-studies/visual-interaction-lab/en.md) · [Türkçe](case-studies/visual-interaction-lab/tr.md) |
 | [Residue Number System and CRT](case-studies/residue-number-system-crt/en.md) | Locally tested educational implementation |
-| [Concurrent Samurai Sudoku](case-studies/samurai-sudoku/en.md) | Locally tested educational implementation |
+| [Samurai Sudoku Studio](https://github.com/yaheaali92/samurai-sudoku-studio-docs/blob/main/docs/en/public-1.0.0.md) | Current documentation for version 1.0.0 |
 
 [Network Foundations — published reading index](https://yahyaalali.com/en/books/network-foundations/)
 
