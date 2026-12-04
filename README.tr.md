@@ -28,7 +28,7 @@ Portfolyomda sunulan projelerin vaka çalışmaları: ele alınan problem, katk�
 | --- | --- |
 | [Görsel Etkileşim Laboratuvarı](case-studies/visual-interaction-lab/tr.md) | Yerelde doğrulanmış özel sürüm adayı |
 | [Kalıntı Sayı Sistemi ve Çin Kalan Teoremi](case-studies/residue-number-system-crt/tr.md) | Yerelde test edilmiş eğitim uygulaması |
-| [Eşzamanlı Samurai Sudoku](case-studies/samurai-sudoku/tr.md) | Yerelde test edilmiş eğitim uygulaması |
+| [Samuray Sudoku Stüdyosu](https://github.com/yaheaali92/samurai-sudoku-studio-docs/blob/main/docs/tr/public-1.0.0.md) | 1.0.0 sürümünün güncel belgeleri |
 
 [Ağ Temelleri — yayımlanan okuma dizini](https://yahyaalali.com/tr/books/network-foundations/)
 
