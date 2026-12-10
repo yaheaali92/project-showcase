@@ -2,40 +2,22 @@
 
 [العربية](ar.md) · [English](en.md) · [Türkçe](tr.md)
 
-Değişen ağ yüküne ve bağlantı arızalarına yanıt veren yönlendirme kararlarını, SDN–MPLS ağlarında hizmet kalitesi açısından değerlendiren doktora araştırması.
+Yahya Ali Alali'nin İstanbul Üniversitesi-Cerrahpaşa Bilgisayar Mühendisliği alanındaki doktora tezi. Tez danışmanı **Prof. Dr. Derya Yıltaş Kaplan**.
 
-**Aşama: Devam eden araştırma**
+![Ağ yollarının kavramsal çizimi](https://yahyaalali.com/images/editorial/routing-paths-r3.webp)
 
-![SDN–MPLS ağlarında akıllı yönlendirme ve hizmet kalitesi](https://yahyaalali.com/images/editorial/routing-paths-r3.webp)
+## Araştırma sorusu
 
-Üretilmiş kavramsal görsel; gerçek arayüz veya araştırma sonucu değildir.
+Aynı ağ kaynaklarını paylaşan uygulamalar hangi koşullarda yol değişikliğinden yararlanır? Gerçek zamanlı iletişim paketlerin zamanında ulaşmasına, dosya aktarımı ise yeterli kapasiteye bağlıdır. Tez, ağ trafiği değişirken hizmet kalitesi, kaynak kullanımı ve yönlendirme kararlılığının nasıl dengelenebileceğini inceler.
 
-## Araştırdığım problem
+## Önerilen mimari
 
-Ağ yükü değiştiğinde veya bir bağlantı arızalandığında, kısa süre önce uygun olan yol artık en iyi seçenek olmayabilir. Araştırmam, çok protokollü etiket anahtarlama (MPLS) kullanan yazılım tanımlı ağlarda yönlendirme kararlarının bu değişikliklere nasıl yanıt verebileceğini ve hizmet kalitesine etkisinin nasıl değerlendirilebileceğini ele alıyor.
+SDN, kontrol kararını paket iletiminden ayırır. MPLS, paketlerin seçilen yol üzerinden iletilmesini sağlar. Geçerliliği denetlenen güncel ölçümler, LSTM'nin kısa vadeli trafik tahminiyle birlikte durum bilgisini oluşturur. MaskablePPO politikası, eylem maskesinin izin verdiği seçenekler arasından mevcut yolu korumayı veya uygun bir alternatife geçmeyi seçer. Yol değiştiğinde OS-Ken tabanlı kontrol uygulaması, OpenFlow 1.3 üzerinden Open vSwitch kurallarını programlar. Uygulama paketleri veri düzleminde kalır. Ölçümler izleme katmanına döner, ödül ise eğitim sırasında politika güncellemelerinde kullanılır.
 
-İstanbul Üniversitesi-Cerrahpaşa’da bilgisayar mühendisliği doktora eğitimime Eylül 2024’te başladım. Çalışmam; ağdan yapılan gözlemleri, mevcut durumun temsilini ve veri trafiği için yol seçimini birbirine bağlıyor.
+## Değerlendirme ve kapsam
 
-## Ağ ölçümünden yol kararına
+Mininet ve Linux, önerilen sistemi tek yollu OSPF-SP ve eşit maliyetli çok yollu OSPF-ECMP ile karşılaştırılabilir koşullarda sınamak için kullanılır. Değerlendirme gecikme, paket kaybı ve yararlı veri aktarım hızının yanı sıra yönlendirme kararlılığını ve yol değiştirme maliyetini kapsar. Kontrollü dağıtık yük, yönlendirmenin dayanıklılığını ve hizmet sürekliliğini değerlendirmeye yarar. Tahmin veya öğrenmenin bağımsız katkısı için kontrollü karşılaştırmalar, genelleme içinse topoloji, trafik, donanım ve ölçüm koşulları dikkate alınmalıdır.
 
-Ağ ölçümlerini, yönlendirme kararını ve programlanabilir iletimi birleştiren bir deney ortamı kuruyorum. Yük ve bağlantı durumu bilgileri, karar mekanizmasının kullanabileceği bir temsile dönüştürülüyor. PPO, yönlendirme kararını veren bileşendir; kararlarının etkisinden öğrenen bir pekiştirmeli öğrenme yöntemidir. LSTM tabanlı trafik tahmini ise karara yardımcı bilgi sağlayan bir bileşen olarak inceleniyor, yönlendirme bileşeninin yerini almıyor.
+Kontrol ile veri iletimi arasındaki ayrım için [yazılım tanımlı ağlara giriş](https://yahyaalali.com/tr/content-library/article/software-defined-networking-sdn/) yazısına bakabilirsiniz.
 
-Kontrol talimatları, iletim cihazlarında seçilen yolu uygular. Kullanıcı paketleri ağın veri yollarından geçmeye devam eder; akıllı bir denetleyici kullanılması her paketin öğrenme programından geçtiği anlamına gelmez.
-
-## Kararın değerlendirilmesi
-
-Kontrollü yoğunluk ve bağlantı arızası senaryolarında yönlendirme davranışını karşılaştırıyorum. Gecikme, gecikmedeki değişim, paket kaybı, aktarım hızı, bağlantı kullanımı ve toparlanma süresi ölçülüyor. Hizmet kalitesi gereksinimleri, bu ölçümleri veri trafiğinin ihtiyaçlarıyla ilişkilendirmeyi sağlıyor; yalnızca kısa bir yol seçmek yeterli kabul edilmiyor.
-
-Ağ ortamını, ölçüm ile karar arasındaki entegrasyonu ve değerlendirme yöntemini geliştiriyorum. Araştırma sürüyor. Sonraki adım, belirli senaryolar için karşılaştırmaları ve istatistiksel doğrulamayı tamamlayıp sonuçları buna göre sunmak.
-
-Kontrol ile veri iletimi arasındaki fark için [yazılım tanımlı ağlara giriş](https://yahyaalali.com/tr/content-library/article/software-defined-networking-sdn/) yazısını okuyabilirsiniz.
-
-## Kısa bakış
-
-- **Problem:** Ağ durumuna ve hizmet kalitesi gereksinimlerine uyum sağlayan yönlendirme kararlarını incelemek.
-- **Hedef kitle:** Ağ ve sistem araştırmacıları ile mühendisleri.
-- **Katkım:** Eylül 2024’ten beri bilgisayar mühendisliği doktora öğrencisi olarak araştırmayı yürütmek.
-- **Teknolojiler ve yöntem:** SDN, MPLS
-- **İncelenebilenler:** Devam eden doktora konusu ve hizmet kalitesi değerlendirme soruları; yayımlanmış nicel sonuç sunulmaz.
-
-[Sitede okumayı sürdür](https://yahyaalali.com/tr/research/phd-routing/) · [Çalışma listesine dön](../../README.tr.md)
+[Tez sayfası ve etkileşimli mimari](https://yahyaalali.com/tr/research/phd-routing/) · [Çalışma listesine dön](../../README.tr.md)

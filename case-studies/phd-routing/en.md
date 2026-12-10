@@ -2,40 +2,22 @@
 
 [العربية](ar.md) · [English](en.md) · [Türkçe](tr.md)
 
-Doctoral research into routing decisions that respond to changing network load and failed links, evaluating their effect on quality of service in SDN–MPLS networks.
+Doctoral research by Yahya Ali Alali in Computer Engineering at Istanbul University-Cerrahpaşa, supervised by **Prof. Dr. Derya Yıltaş Kaplan**.
 
-**Stage: Ongoing research**
+![Conceptual illustration of network paths](https://yahyaalali.com/images/editorial/routing-paths-r3.webp)
 
-![Intelligent routing and quality of service in SDN–MPLS networks](https://yahyaalali.com/images/editorial/routing-paths-r3.webp)
+## Research question
 
-Generated conceptual illustration, not an actual interface or research result.
+When does changing a path help applications sharing network resources? Real-time communication depends on timely packet delivery, while bulk transfers need sufficient capacity. This research examines how routing decisions can account for quality of service, resource use, and route stability as traffic conditions change.
 
-## The routing problem
+## Proposed architecture
 
-When network load changes or a link fails, a route that was appropriate a moment ago may no longer be the best choice. My research examines how routing decisions can respond to these changes in software-defined networks using multiprotocol label switching (MPLS), and how their effects on quality of service can be evaluated.
+SDN separates control decisions from packet forwarding. MPLS carries packets along the selected path. Validated measurements and a short-term LSTM traffic forecast inform the network state. MaskablePPO uses that state to choose among permitted actions, including retaining the current path. When the policy selects an eligible alternative, an OS-Ken control application programs Open vSwitch forwarding rules through OpenFlow 1.3. Application traffic stays in the data plane. Measurements feed back into monitoring, and the reward is used to update the policy during training.
 
-I began my Computer Engineering doctorate at Istanbul University-Cerrahpaşa in September 2024. The work connects network observations, a representation of the current state and the selection of routes for data traffic.
+## Evaluation and scope
 
-## Connecting observations and decisions
+The study uses Mininet and Linux to compare the proposed system with single-path OSPF-SP and equal-cost multipath OSPF-ECMP under matched conditions. The evaluation considers latency, packet loss, and goodput alongside routing stability and the cost of changing paths. Controlled distributed load supports resilience and service-continuity evaluation. Isolating the contribution of forecasting or learning requires controlled comparisons, and generalization depends on the test topology, traffic, hardware, and measurement conditions.
 
-I build an experimental environment linking network measurements, routing decisions and programmable forwarding. Load and link-state observations are prepared as inputs to the decision process. PPO is the routing-decision component: a reinforcement-learning method that learns from the effects of its decisions. LSTM-based traffic prediction is being studied as an auxiliary input, not as a replacement for the routing component.
+The [introduction to software-defined networking](https://yahyaalali.com/en/content-library/article/software-defined-networking-sdn/) provides background on the separation of control and forwarding.
 
-Control instructions program the forwarding devices. User packets remain on the network's data paths; using an intelligent controller does not mean that every packet passes through the learning program.
-
-## Evaluating the chosen route
-
-The evaluation considers controlled congestion and link failures, comparing routing behaviour under defined experimental conditions. Measurements include latency, jitter, packet loss, throughput, link utilisation and recovery time. Quality-of-service requirements connect these measures to traffic needs rather than treating a short path as sufficient by itself.
-
-My contribution covers the network environment, the measurement-to-decision integration and the evaluation method. Research is ongoing. The next step is to complete the comparisons and statistical validation for defined scenarios before presenting their results.
-
-The [introduction to software-defined networking](https://yahyaalali.com/en/content-library/article/software-defined-networking-sdn/) explains the distinction between control and data forwarding.
-
-## At a glance
-
-- **Problem:** Studying routing decisions that adapt to network state and quality-of-service requirements.
-- **Audience:** Network and systems researchers and engineers.
-- **My role:** Computer Engineering doctoral student, pursuing the work since September 2024.
-- **Technologies and method:** SDN, MPLS
-- **Available to review:** An ongoing doctoral topic and public QoS evaluation questions, without published quantitative results.
-
-[Continue reading on the website](https://yahyaalali.com/en/research/phd-routing/) · [Back to selected work](../../README.md)
+[Thesis page and interactive architecture](https://yahyaalali.com/en/research/phd-routing/) · [Back to selected work](../../README.md)
