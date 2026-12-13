@@ -1,6 +1,6 @@
 # مراقبة الطفل بالحساسات
 
-[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [مراقبة الطفل بالحساسات](https://yahyaalali.com/works/baby-monitor/)
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [مراقبة الطفل بالحساسات](https://yahyaalali.com/academic-projects/baby-monitor/)
 
 ## النبض والأكسجين ومحيط الطفل، في منظومة متابعة مترابطة
 
@@ -74,7 +74,7 @@
 
 محاكاة لشرح الفكرة، وليست اتصالًا بجهاز أو قراءات لطفل.
 
-[↗ استكشف لوحة المتابعة](https://yahyaalali.com/works/baby-monitor/#baby-monitor-section-3)
+[↗ استكشف لوحة المتابعة](https://yahyaalali.com/academic-projects/baby-monitor/#baby-monitor-section-3)
 
 ## 04 · الحساسات وبنية الجهاز
 
@@ -145,7 +145,7 @@
 
 المصدر البرمجي النهائي محفوظ في مستودع خاص. يمنح المالك الوصول لمن يوافق عليهم؛ لا يلزم حساب لقراءة هذا التوثيق العام.
 
-[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [مراقبة الطفل بالحساسات](https://yahyaalali.com/works/baby-monitor/)
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [مراقبة الطفل بالحساسات](https://yahyaalali.com/academic-projects/baby-monitor/)
 
 ## المراجع التقنية
 

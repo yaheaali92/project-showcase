@@ -1,6 +1,6 @@
 # Baby Sensor Monitor
 
-[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Baby Sensor Monitor](https://yahyaalali.com/en/works/baby-monitor/)
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Baby Sensor Monitor](https://yahyaalali.com/en/academic-projects/baby-monitor/)
 
 ## Pulse, oxygen saturation and the child’s surroundings, brought together
 
@@ -74,7 +74,7 @@ An interactive dashboard with illustrative data: change the reading state and ad
 
 A simulation explaining the idea, not a device connection or readings from a child.
 
-[↗ Explore the monitoring dashboard](https://yahyaalali.com/en/works/baby-monitor/#baby-monitor-section-3)
+[↗ Explore the monitoring dashboard](https://yahyaalali.com/en/academic-projects/baby-monitor/#baby-monitor-section-3)
 
 ## 04 · Sensors and device architecture
 
@@ -145,7 +145,7 @@ The current firmware presents readings locally through a computer. Hardware veri
 
 The final source is held in a private repository. The owner grants access to approved collaborators; this public documentation requires no account.
 
-[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Baby Sensor Monitor](https://yahyaalali.com/en/works/baby-monitor/)
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Baby Sensor Monitor](https://yahyaalali.com/en/academic-projects/baby-monitor/)
 
 ## Technical references
 

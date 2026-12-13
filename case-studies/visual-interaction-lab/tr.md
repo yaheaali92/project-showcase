@@ -4,7 +4,7 @@
 
 Bu bilgisayarlı görü laboratuvarında resim veya video ile yüz ifadelerini analiz edin, el hareketlerini tanıyın, maskeyi algılayın veya görünür yaşı tahmin edin. Yüz ve el modları, izin verdiğinizde kamerayı da kullanabilir.
 
-[Türkçe proje sayfası](https://yahyaalali.com/tr/works/visual-interaction-lab/) · [Web laboratuvarını aç](https://visual-interaction-lab-preview.pages.dev/?lang=tr)
+[Türkçe proje sayfası](https://yahyaalali.com/tr/academic-projects/visual-interaction-lab/) · [Web laboratuvarını aç](https://visual-interaction-lab-preview.pages.dev/?lang=tr)
 
 ## Görsel kimlik
 

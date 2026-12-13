@@ -2,7 +2,7 @@
 
 [العربية](ar.md) · [English](en.md) · [Türkçe](tr.md)
 
-[Published case study](https://yahyaalali.com/en/works/smart-bin/)
+[Published case study](https://yahyaalali.com/en/academic-projects/smart-bin/)
 
 Embedded systems · Sensing and connectivity
 
@@ -26,7 +26,7 @@ Is there still room in the bin, or is it time to empty it? That is the question 
 
 This is a static explanatory view, not a reading from a connected device. The interactive simulation and sound are available in the website case study.
 
-[Try the simulation and sound example](https://yahyaalali.com/en/works/smart-bin/#smart-bin-section-0)
+[Try the simulation and sound example](https://yahyaalali.com/en/academic-projects/smart-bin/#smart-bin-section-0)
 
 ![Sensing, display and alert sequence — explanatory diagram](assets/journey-en.png)
 
@@ -142,7 +142,7 @@ The software evidence dated 27 November 2026 records 65 logic cases, 10 actual-a
 
 [Watch the prototype video](https://www.youtube.com/watch?v=GwyfZ4DQr9k)
 
-[Published case study](https://yahyaalali.com/en/works/smart-bin/)
+[Published case study](https://yahyaalali.com/en/academic-projects/smart-bin/)
 
 ### Source and reuse
 

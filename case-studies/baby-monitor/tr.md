@@ -1,6 +1,6 @@
 # Sensörlerle Bebek İzleme
 
-[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Sensörlerle Bebek İzleme](https://yahyaalali.com/tr/works/baby-monitor/)
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Sensörlerle Bebek İzleme](https://yahyaalali.com/tr/academic-projects/baby-monitor/)
 
 ## Nabız, oksijen doygunluğu ve bebeğin çevresi bir arada
 
@@ -74,7 +74,7 @@ Her okuma bağlantılı üç aşamadan geçer: sensör veriyi toplar, denetleyic
 
 Fikri açıklayan bir simülasyondur; cihaz bağlantısı veya bir bebeğe ait ölçüm değildir.
 
-[↗ İzleme panelini keşfedin](https://yahyaalali.com/tr/works/baby-monitor/#baby-monitor-section-3)
+[↗ İzleme panelini keşfedin](https://yahyaalali.com/tr/academic-projects/baby-monitor/#baby-monitor-section-3)
 
 ## 04 · Sensörler ve cihaz mimarisi
 
@@ -145,7 +145,7 @@ Mevcut yazılım okumaları bir bilgisayar üzerinden yerel olarak sunar. Donan�
 
 Son kaynak özel depoda tutulur. Sahibi onaylı kişilere erişim verir; bu genel belgeyi okumak için hesap gerekmez.
 
-[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Sensörlerle Bebek İzleme](https://yahyaalali.com/tr/works/baby-monitor/)
+[العربية](ar.md) · [English](en.md) · [Türkçe](tr.md) · [Sensörlerle Bebek İzleme](https://yahyaalali.com/tr/academic-projects/baby-monitor/)
 
 ## Teknik kaynaklar
 

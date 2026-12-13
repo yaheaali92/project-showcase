@@ -2,7 +2,7 @@
 
 [العربية](ar.md) · [English](en.md) · [Türkçe](tr.md)
 
-[دراسة الحالة المنشورة](https://yahyaalali.com/works/smart-bin/)
+[دراسة الحالة المنشورة](https://yahyaalali.com/academic-projects/smart-bin/)
 
 أنظمة مدمجة · استشعار واتصال
 
@@ -26,7 +26,7 @@
 
 الصورة شرح ثابت للمحاكاة، وليست قراءة من جهاز متصل. التفاعل والصوت متاحان في دراسة الحالة على الموقع.
 
-[جرّب المحاكاة والمثال الصوتي](https://yahyaalali.com/works/smart-bin/#smart-bin-section-0)
+[جرّب المحاكاة والمثال الصوتي](https://yahyaalali.com/academic-projects/smart-bin/#smart-bin-section-0)
 
 ![مسار القياس والعرض والتنبيه — رسم توضيحي](assets/journey-ar.png)
 
@@ -142,7 +142,7 @@ GPIO27 → دارة قيادة عند الحاجة
 
 [شاهد فيديو النموذج](https://www.youtube.com/watch?v=GwyfZ4DQr9k)
 
-[دراسة الحالة المنشورة](https://yahyaalali.com/works/smart-bin/)
+[دراسة الحالة المنشورة](https://yahyaalali.com/academic-projects/smart-bin/)
 
 ### الشيفرة وحقوق الاستخدام
 

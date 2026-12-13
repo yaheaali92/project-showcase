@@ -2,7 +2,7 @@
 
 [العربية](ar.md) · [English](en.md) · [Türkçe](tr.md)
 
-[Yayımlanan proje incelemesi](https://yahyaalali.com/tr/works/smart-bin/)
+[Yayımlanan proje incelemesi](https://yahyaalali.com/tr/academic-projects/smart-bin/)
 
 Gömülü sistemler · Algılama ve bağlantı
 
@@ -26,7 +26,7 @@ Kutuda hâlâ yer var mı, yoksa boşaltma zamanı geldi mi? Proje bu soruyu yan
 
 Bu görsel, bağlı bir cihazın ölçümü değil, simülasyonun sabit açıklamasıdır. Etkileşim ve ses örneği web sitesindeki incelemede kullanılabilir.
 
-[Simülasyonu ve ses örneğini dene](https://yahyaalali.com/tr/works/smart-bin/#smart-bin-section-0)
+[Simülasyonu ve ses örneğini dene](https://yahyaalali.com/tr/academic-projects/smart-bin/#smart-bin-section-0)
 
 ![Ölçüm, gösterim ve uyarı akışı — açıklayıcı çizim](assets/journey-tr.png)
 
@@ -142,7 +142,7 @@ Elektrik bağlantıları, sensör kalibrasyonu, ölçüm doğruluğu, sesli uyar
 
 [Prototip videosunu izle](https://www.youtube.com/watch?v=GwyfZ4DQr9k)
 
-[Yayımlanan proje incelemesi](https://yahyaalali.com/tr/works/smart-bin/)
+[Yayımlanan proje incelemesi](https://yahyaalali.com/tr/academic-projects/smart-bin/)
 
 ### Kaynak ve kullanım hakları
 

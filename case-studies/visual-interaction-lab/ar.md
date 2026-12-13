@@ -4,7 +4,7 @@
 
 مختبر تفاعلي للرؤية الحاسوبية. اختر صورة أو فيديو لتجربة تحليل تعبيرات الوجه، والتعرّف على إيماءات اليد، وكشف الكمامة، أو تقدير العمر الظاهري. ويعمل تحليل الوجه واليد أيضًا بالكاميرا بعد إذنك.
 
-[صفحة المشروع بالعربية](https://yahyaalali.com/works/visual-interaction-lab/) · [جرّب المختبر على الويب](https://visual-interaction-lab-preview.pages.dev/?lang=ar)
+[صفحة المشروع بالعربية](https://yahyaalali.com/academic-projects/visual-interaction-lab/) · [جرّب المختبر على الويب](https://visual-interaction-lab-preview.pages.dev/?lang=ar)
 
 ## الهوية البصرية
 

@@ -4,7 +4,7 @@
 
 This computer vision lab lets you analyze facial expressions, recognize hand gestures, detect masks and estimate apparent age from images or video. The face and hand modes also accept camera input with your permission.
 
-[English project page](https://yahyaalali.com/en/works/visual-interaction-lab/) · [Open the web lab](https://visual-interaction-lab-preview.pages.dev/?lang=en)
+[English project page](https://yahyaalali.com/en/academic-projects/visual-interaction-lab/) · [Open the web lab](https://visual-interaction-lab-preview.pages.dev/?lang=en)
 
 ## Visual identity
 
