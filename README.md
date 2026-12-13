@@ -27,7 +27,6 @@ Case studies for the projects presented on my portfolio: their problem, my role,
 | Work | Status |
 | --- | --- |
 | [Visual Interaction Lab](case-studies/visual-interaction-lab/en.md) | Local verification; private release candidate |
-| [Residue Number System and CRT](case-studies/residue-number-system-crt/en.md) | Locally tested educational implementation |
 | [Samurai Sudoku Studio](https://github.com/yaheaali92/samurai-sudoku-studio-docs/blob/main/docs/en/public-1.0.0.md) | Current documentation for version 1.0.0 |
 
 [Network Foundations — published reading index](https://yahyaalali.com/en/books/network-foundations/)
